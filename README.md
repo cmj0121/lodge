@@ -115,6 +115,8 @@ confirms an answer stays in the workspace it was given in.
 
 | Credential   | What it means                                                                                              |
 | ------------ | ---------------------------------------------------------------------------------------------------------- |
+| Source       | Only what you type in the sheet; Lodge reads none from the keychain, iCloud Keychain or another browser    |
+| Stored       | Only in memory, held by WebKit for that workspace or Anonymous tab; never written to the keychain or disk  |
 | Asked        | A site's HTTP sign-in request (Basic, Digest, NTLM) gets a sheet in the tab that asked                     |
 | Asked        | Cancel shows the site's own page                                                                           |
 | Warned       | Basic sign-in over plain `http`: the sheet says the answer is sent unencrypted                             |
